@@ -1,0 +1,218 @@
+/* Estilos para el portafolio de Juan Vargas */
+html, body{
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+/* Estilos para el header */
+header{
+  color: black;
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+/*  Estilo para el titulo del header */
+header h1{
+  justify-content: center;
+  align-items: center;
+  padding: 30px ;
+  margin: 0;
+  font-size: 36px;
+  font-weight: bold;
+  text-transform: capitalize;
+  text-align: center;
+}
+/* Estilos para el menu de navegacion */
+.menu{
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 90px;
+}
+/* Estilos para los enlaces de los proyectos */
+.proyectos{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 10px;
+  justify-items: center;
+  list-style: none;
+  padding: 50px;
+  margin: 0;
+}
+/* Estilos para los botones del menu y proyectos */
+a.boton{
+  display: inline-block;
+  text-decoration: none;
+  color: black;
+  padding: 10px 20px;
+  border: 2px solid white;
+  border-radius: 10px;
+  background: transparent;
+  transition: all 0.3s ease;
+}
+/* Animacion para los botones del menu y proyectos */
+a.boton:hover{
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(5px);
+  transform: scale(1.1);
+  border-color: rgb(154, 255, 255);
+  box-shadow: 0 0 10px rgb(154, 255, 255);
+}
+/* Estilos para las secciones del portafolio */
+.section{
+  padding: 20px;
+  margin: 10px;
+}
+/* Estilos para el background y la tipografia del portafolio */
+body#portafolio{
+  min-height: 100vh;
+  background-image: url(../assets/Imagenes/fondo.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: 'SF Pro Display', sans-serif;
+}
+/* Estilos para el texto de las secciones, header y footer */
+section, header, footer{
+  text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}
+/* Estilos para el subtitulo de una de las secciones */
+#sobre-mi h2{
+  padding: 10px;
+  font-size: 30px;
+  text-transform: capitalize;
+  text-align: center;
+}
+/* Estilos para el texto del subtitulo de una de las secciones */
+#sobre-mi p{
+  padding: 10px;
+  text-align: center;
+}
+/* Estilos para el subtitulo de la seccion de proyectos */
+#proyectos h2{
+  padding: 10px;
+  font-size: 30px;
+  text-transform: capitalize;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+/* Estilos para el texto de la seccion de proyectos */
+#proyectos p{
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+/* Estilos para la lista de proyectos */
+#proyectos li{
+  display: flex;
+  justify-content: center;
+}
+/* Estilo para la seccion de contacto */
+#contacto{
+  margin: 0;
+  padding: 0;
+}
+/* Estilos para el formulario de contacto */
+.formulario{
+  max-width:  500px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+}
+/* Estilos para los campos del formulario de contacto */
+.formulario textarea,
+.formulario input{
+  padding: 6px 0;
+  border-radius: 5px;
+  text-align: center;
+}
+/* Estilos para el subtitulo del formulario de contacto */
+.formulario h2{
+  text-align: center;
+  font-size: 28px;
+  text-transform: capitalize;
+}
+/* Estilos para las etiquetas del formulario de contacto */
+.formulario label{
+  display: flex;
+  flex-direction: column;
+  font-weight: bold;
+  gap: 5px;
+}
+/* Estilos para el textarea del formulario de contacto */
+.formulario textarea{
+  resize: none;
+  min-height: 100px;
+}
+/* Estilos para el boton del formulario de contacto */
+.formulario button{
+  padding: 10px;
+  border: 2px solid white;
+  border-radius: 10px;
+  background: transparent;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+/* Animacion para el boton del formulario de contacto */
+.formulario button:hover{
+  background: rgba(255, 255, 255, 0.2); 
+  backdrop-filter: blur(5px); 
+  transform: scale(1.05);
+  border-color: rgb(154, 255, 255);
+  box-shadow: 0 0 10px rgb(154, 255, 255);
+}
+/* Estilos para el foco en los campos del formulario de contacto */
+.formulario input:focus,
+.formulario textarea:focus{
+  box-shadow: 0 0 5px rgb(154, 255, 255);
+}
+/* Este es un apartado para  que la pagina sea responsive y se adapte a diferentes tamaños de pantalla */
+@media (max-width: 1024px) {
+  header{
+      padding: 20px 0;
+  }
+
+  .menu {
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+  }
+  .menu li{
+      width: 100%;
+  }
+
+  .proyectos{
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px;
+  }
+
+  #sobre-mi h2{
+      font-size: 28px;
+  }
+
+  #proyectos h2{
+      font-size: 24px;
+  }
+}
+
+
+
+
+
+
+
+

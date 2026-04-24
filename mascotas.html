@@ -1,44 +1,69 @@
+<!-- DOCTYPE html define el archivo para la pagina de mascotas-->
 <!DOCTYPE html>
-<html lang="en">
+<!-- Elemento raiz de la pagina y se define el idioma -->
+<html lang="es">
+<!-- Elemento head contiene metadatos y enlaces a archivos externos -->
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mascotas</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="mascota.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mascotas</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/mascota.css">
 </head>
+<!-- Elemento body contiene el contenido visible de la pagina -->
 <body id="page-mascotas">
+  <!-- Elemento header contiene el título de la página -->
   <header>
-    <div>
       <h1>Mis Mascotas</h1>
-    </div>
   </header>
+  <!-- Elemento main contiene el contenido principal de la página -->
   <main>
+    <!-- Sección para la galería de mascotas -->
     <section class="galeria">
-
+      <!-- Artículo para cada mascota con su nombre, imagen y descripción -->
       <article>
         <h2>Golden Retriever</h2>
-          <img src="Imagenes/goldencito.png.webp" alt="Perro Golden Retriever">
+          <img src="assets/Imagenes/goldencito.png.webp" alt="Perro Golden Retriever" loading="lazy">
         <p>Es un perro muy leal y juguetón.</p>
       </article>
 
       <article>
         <h2>Gato Naranjoso</h2>
-          <img src="Imagenes/naranjoso.png.webp" alt="Gato Naranjoso">
+          <img src="assets/Imagenes/naranjoso.png.webp" alt="Gato Naranjoso" loading="lazy">
         <p>Es un gato muy cariñoso y juguetón.</p>
       </article>
 
       <article>
         <h2>Lorito</h2>
-          <img src="Imagenes/lorito.png" alt="Lorito">
+          <img src="assets/Imagenes/lorito.png" alt="Lorito" loading="lazy">
         <p>Es un pájaro muy colorido y parlanchín.</p>
       </article>
 
+      <article>
+        <h2>Hamster</h2>
+          <img src="assets/Imagenes/Hamster.jpg.webp" alt="Hamster" loading="lazy">
+        <p>Es una mascota muy solitaria, le gusta almacenar su comida en las mejillas.</p>
+      </article>
+
+      <article>
+        <h2>Huron</h2>
+          <img src="assets/Imagenes/Huron.jpg.webp" alt="Huron" loading="lazy">
+        <p>Es una mascota muy curiosa, energica, inteligente y sociable.</p>
+      </article>
+      
+      <article>
+        <h2>Conejito</h2>
+          <img src="assets/Imagenes/conejito.jpg.webp" alt="Conejito" loading="lazy">
+        <p>Es una mascota muy bonita y saltarina, le gusta mucho comer zanahorias.</p>
+      </article>
+
     </section>
-    <div id ="volver">
+    <!-- div para el botón de volver a la página principal -->
+    <div class ="volver">
       <a href="index.html" class="boton">Volver a la pagina anterior</a>
     </div>
   </main>
+  <!-- Elemento footer contiene el pie de página -->
   <footer>
     Copyright © 2026 Juan Vargas. Todos los derechos reservados.
   </footer>
