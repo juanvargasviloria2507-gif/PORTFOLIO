@@ -18,21 +18,21 @@
       <!-- Elemento h1 contiene el titulo principal de la pagina -->
       <h1>Portafolio Juan Vargas</h1>
       <!-- Elemento nav contiene la barra de navegacion contine tags ul que son tags para crear listas desordenadas y li para crear los items de la lista -->
-    <nav>
-      <ul class="menu">
-        <li>
-          <a class="boton" href="#sobre-mi">sobre mi</a>
-        </li>
-        <li>
-          <a class="boton" href="mascotas.html">mascotas</a>
-        </li>
-        <li>
-          <a class="boton" href="#proyectos">proyectos</a>
-        </li>
-        <li>
-          <a class="boton" href="#contacto">contacto</a>
-        </li>
-      </ul>
+      <nav id="menu">
+        <ul class="menu" >
+          <li>
+            <a class="boton" href="#sobre-mi">sobre mi</a>
+          </li>
+          <li>
+            <a class="boton" href="mascotas.html">mascotas</a>
+          </li>
+          <li>
+            <a class="boton" href="#proyectos">proyectos</a>
+          </li>
+          <li>
+            <a class="boton" href="#contacto">contacto</a>
+          </li>
+        </ul>
     </nav>
   </header>
   <!-- Elemento main contiene el contenido principal de la pagina -->
@@ -41,15 +41,19 @@
   <section id="sobre-mi" class="section">
     <!-- Elemento h2 contiene el subtítulo de la sección y un parrafo defenido con la tag <p> -->
     <h2>Sobre mi</h2>
-    <p>Mi nombre es Juan Vargas, nací en 2004 en Barranquilla. Soy futbolista polifuncional    (jugador que se desempeña en diferentes posiciones dentro del campo) y deportista de alto rendimiento. Me gusta la actividad física, escuchar música —mi banda favorita es Morat y uno de mis artistas favoritos es Feid— y actualmente estoy aprendiendo desarrollo de software.</p>
+    <p id="texto-sobre-mi">Mi nombre es Juan Vargas, nací en 2004 en Barranquilla. Soy futbolista polifuncional    (jugador que se desempeña en diferentes posiciones dentro del campo) y deportista de alto rendimiento. Me gusta la actividad física, escuchar música —mi banda favorita es Morat y uno de mis artistas favoritos es Feid— y actualmente estoy aprendiendo desarrollo de software.</p>
+    <!-- Botón para cambiar el texto de la sección "Sobre mi" -->
+    <button id="btn-texto">cambiar texto</button>
   </section>
   <!-- Seccion para los proyectos de Juan Vargas -->
   <section id="proyectos" class="section">
     <!-- Elemento h2 contiene el subtítulo de la sección y un parrafo defenido con la tag <p> -->
     <h2>Proyectos</h2>
     <p>Este apartado, puedes acceder al repositorio de mis proyectos</p>
-    <!-- Elemento ul contiene una lista de enlaces a los proyectos de Juan Vargas, cada enlace es un elemento li -->    
-    <ul class="proyectos">
+      <!-- Botón para mostrar u ocultar la lista de proyectos -->
+     <button id="btn-proyectos">Mostrar / Ocultar proyectos</button>    
+    <!-- Elemento ul contiene una lista de enlaces a los proyectos de Juan Vargas, cada enlace es un elemento li -->
+    <ul class="proyectos" id="lista-proyectos">
       <li>       
           <a class="boton" href="https://github.com/juanvargasviloria2507-gif/Proyecto-python.git" target="_blank" rel="noopener noreferrer">Proyecto 1</a>    
       </li>
@@ -81,6 +85,9 @@
     <p>
       © 2026 Juan Vargas — Todos los derechos reservados
     </p>
-  </footer>   
+  </footer>
+  <script src="script.js" defer></script>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>   
 </body>
 </html>

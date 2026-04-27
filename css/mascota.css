@@ -1,10 +1,18 @@
-/* Estilos generales para la página de mascotas */
+/* ===============================
+   RESET / GENERAL
+=============================== */
 html, body{
   margin: 0;
   padding: 0;
   min-height: 100vh;
+  overflow-x: hidden;
 }
-/* Estilos para el fondo y la tipografía de la página de mascotas */
+*{
+  box-sizing: border-box;
+}
+/* ===============================
+   BODY / FONDO
+=============================== */
 body#page-mascotas{
   min-height: 100vh;
   background-image: url(../assets/Imagenes/fondom.jpg);
@@ -13,24 +21,30 @@ body#page-mascotas{
   background-repeat: no-repeat;
   font-family: 'SF Pro Display', sans-serif;
 }
-/* Estilos para el título de la página de mascotas */
+
+/* ===============================
+   TÍTULO
+=============================== */
 h1{
   padding: 20px;
-  font-size: 36px;
+  font-size: 2.25rem;
   text-transform: capitalize;
   text-align: center;
 }
-/* Estilos para la galería de mascotas */
+
+/* ===============================
+   GALERÍA
+=============================== */
 .galeria{
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
   padding: 20px;
 }
-/* Estilos para los artículos de la galería de mascotas */
-article{
+
+/* TARJETAS */
+.galeria article{
   width: 100%;
-  max-width: 600px;
   padding: 20px;
   background-color: rgba(255, 255, 255, 0.8);
   border-radius: 10px;
@@ -38,62 +52,136 @@ article{
   flex-direction: column;
   align-items: center;
   box-sizing: border-box;
-  margin: auto;
+  overflow: hidden;
 }
-/* Estilos para los subtítulos de los artículos de la galería de mascotas */
-article h2{
+
+/* TEXTO TARJETAS */
+.galeria article h2{
   padding: 10px 15px;
-  font-size: 30px;
+  font-size: 1.875rem;
   text-transform: capitalize;
 }
-/* Estilos para los párrafos de los artículos de la galería de mascotas */
-article p{
+
+.galeria article p{
   padding: 30px;
 }
-/* Estilos para las imágenes de los artículos de la galería de mascotas */
-img{
-  width: 100%;
-  aspect-ratio: 16/9;
+
+.galeria article:hover{
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+/* ===============================
+   IMÁGENES GALERÍA
+=============================== */
+.galeria img{
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 4/3;
   object-fit: cover;
   border-radius: 10px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
   transition: transform 0.3s ease;
 }
-/* Animación para las imágenes de los artículos de la galería de mascotas */
-img:hover{
+
+/* HOVER IMÁGENES */
+.galeria img:hover{
   transform: scale(1.05);
 }
-/* Estilos para el botón de volver a la página principal */
+
+/* ===============================
+   BOTÓN VOLVER
+=============================== */
 .volver{
   display: flex;
   justify-content: center;
   padding: 20px;
 }
-/* Estilos para el enlace del botón de volver a la página principal */
+
 .boton{
   padding: 10px 20px;
   text-decoration: none;
   color: #333;
   font-weight: bold;
-  transition: transform 0.5s ease, background-color 0.5s ease, color 0.5s ease, border-radius 0.5s ease;
+  border-radius: 10px;
+  transition: all 0.3s ease;
 }
-/* Animación para el enlace del botón de volver a la página principal */
+
+/* HOVER BOTÓN */
 .boton:hover{
   background-color: #656565;
   color: #fff;   
-  border-radius: 10px;
   transform: scale(1.1);
 }
-/* Estilos para el pie de página de la página de mascotas */
+
+/* ===============================
+   FOOTER
+=============================== */
 footer{
   display: flex;
   flex-direction: column;
   margin: 5px;
 }
-/* Esta es una sección para hacer que la página de mascotas sea responsive y se adapte a diferentes tamaños de pantalla */
-@media (max-width: 600px) {
+
+/* ===============================
+   MEDIA QUERIES (TASK 2)
+=============================== */
+
+/* TABLET */
+@media (max-width: 768px) {
+
+  h1{
+    font-size: 1.75rem;
+    padding: 15px;
+  }
+
   .galeria{
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .galeria article{
+    padding: 15px;
+  }
+
+  .galeria article h2{
+    font-size: 1.5rem;
+  }
+
+  .galeria article p{
+    padding: 15px;
+    font-size: 0.9rem;
   }
 }
 
+/* MOBILE */
+@media (max-width: 480px) {
+
+  h1{
+    font-size: 1.375rem;
+    padding: 10px;
+  }
+
+  .galeria{
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .galeria article{
+    padding: 10px;
+  }
+
+  .galeria article h2{
+    font-size: 1.25rem;
+  }
+
+  .galeria article p{
+    padding: 10px;
+    font-size: 0.8125rem;
+  }
+
+  .volver{
+    padding: 15px;
+  }
+}
